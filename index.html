@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PERFIL PERSONAL - William David</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body {
+  margin:0;
+  padding:0;
+  font-family:'Poppins', sans-serif;
+  background: linear-gradient(-45deg,#89f7fe,#66a6ff,#fbc2eb,#f7797d);
+  background-size:400% 400%;
+  animation:bgmove 20s ease infinite;
+  color:#fff;
+}
+@keyframes bgmove {
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+.container {
+  max-width:860px;
+  margin:20px auto;
+  background:rgba(0,0,0,0.5);
+  border-radius:20px;
+  padding:30px;
+  backdrop-filter: blur(8px);
+  box-shadow:0 10px 35px rgba(0,0,0,0.45);
+}
+h1 { 
+  text-align:center; 
+  font-size:32px; 
+  color:black; 
+  background:rgba(255,255,255,0.8); 
+  display:inline-block; 
+  padding:10px 20px; 
+  border-radius:12px; 
+  margin-bottom:20px; 
+}
+.profile { 
+  display:flex; 
+  flex-wrap:wrap; 
+  gap:20px; 
+  justify-content:center; 
+  align-items:center; 
+  margin-bottom:30px; 
+}
+.profile img { 
+  width:180px; 
+  height:180px; 
+  border-radius:50%; 
+  object-fit:cover; 
+  border:5px solid rgba(255,255,255,0.9); 
+  box-shadow:0 8px 30px rgba(0,0,0,0.45); 
+}
+.info { 
+  min-width:280px; 
+  max-width:500px; 
+}
+.info p { 
+  margin:8px 0; 
+  font-size:16px; 
+}
+.info .label { 
+  font-weight:700; 
+  color:#00f2fe; 
+}
+.contacts h2 { 
+  color:red; 
+  margin-bottom:15px; 
+  font-size:22px; 
+}
+.contact { 
+  display:flex; 
+  align-items:center; 
+  gap:14px; 
+  background:rgba(0,0,0,0.45); 
+  padding:12px; 
+  border-radius:12px; 
+  margin-bottom:12px; 
+  box-shadow:0 6px 18px rgba(0,0,0,0.45); 
+}
+.contact img { 
+  width:84px; 
+  height:84px; 
+  border-radius:50%; 
+  object-fit:cover; 
+  border:3px solid rgba(255,255,255,0.9); 
+}
+.meta p { 
+  margin:4px 0; 
+  color:#fff; 
+  font-weight:600; 
+}
+.buttons { 
+  margin-top:8px; 
+  display:flex; 
+  gap:8px; 
+  flex-wrap:wrap; 
+}
+.btn { 
+  display:inline-flex; 
+  align-items:center; 
+  gap:8px; 
+  padding:9px 14px; 
+  border-radius:20px; 
+  font-weight:700; 
+  color:#fff; 
+  box-shadow:0 6px 16px rgba(0,0,0,0.35); 
+  transition: transform 0.18s; 
+}
+.btn:active { transform: translateY(1px); }
+.call { background: linear-gradient(45deg,#4facfe,#00f2fe); }
+.wa { background: linear-gradient(45deg,#25D366,#128C7E); }
+.socials { margin-bottom:30px; text-align:center; }
+.socials a { 
+  display:inline-block; 
+  margin:8px; 
+  padding:10px 16px; 
+  border-radius:20px; 
+  font-weight:700; 
+  color:#fff; 
+  box-shadow:0 6px 16px rgba(0,0,0,0.35); 
+  transition: transform 0.18s; 
+}
+.socials a:active { transform:translateY(1px); }
+.whatsapp { background: linear-gradient(45deg,#25D366,#128C7E); }
+.facebook { background: linear-gradient(45deg,#3b5998,#4c69ba); }
+.instagram { background: linear-gradient(45deg,#f58529,#dd2a7b,#8134af,#515bd4); }
+.tiktok { background: black; }
+@media(max-width:720px){
+  .profile{flex-direction:column;}
+  .info{text-align:center;}
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <h1>PERFIL PERSONAL</h1>
+  </header>
+
+  <!-- Redes Sociales -->
+  <div class="socials">
+    <h2>Mis Redes Sociales</h2>
+    <a class="whatsapp" href="https://wa.me/50257536204" target="_blank">WhatsApp</a>
+    <a class="facebook" href="https://www.facebook.com/share/1EzyMApZWd/" target="_blank">Facebook</a>
+    <a class="instagram" href="https://www.instagram.com/01_widachar?igsh=MXkxNTF1ZGR0Nmtvdg==" target="_blank">Instagram</a>
+    <a class="tiktok" href="https://www.tiktok.com/@widachar?_t=ZM-90sSZeS5QcO&_r=1" target="_blank">TikTok</a>
+  </div>
+
+  <!-- PERFIL PERSONAL -->
+  <div class="profile">
+    <img src="https://i.ibb.co/DfHN4wYw/william.jpg" alt="Foto William">
+    <div class="info">
+      <p><span class="label">Nombre:</span> William David</p>
+      <p><span class="label">Apellidos:</span> Choc Arrecis</p>
+      <p><span class="label">Fecha de nacimiento:</span> 4 de julio de 2005</p>
+    </div>
+  </div>
+
+  <!-- Contactos -->
+  <div class="contacts">
+    <h2>Contactos de Emergencia</h2>
+    <div class="contact">
+      <img src="https://i.ibb.co/cXxS5vK3/papa.jpg" alt="Foto Francisco">
+      <div class="meta">
+        <p>Papá: <strong>Francisco Choc</strong></p>
+        <p>Tel: <strong>+502 4504-6999</strong></p>
+        <div class="buttons">
+          <a class="btn call" href="tel:+50245046999">Llamar</a>
+          <a class="btn wa" href="https://wa.me/50245046999" target="_blank">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="contact">
+      <img src="https://i.ibb.co/zVKyCXW0/mama.jpg" alt="Foto Angelica">
+      <div class="meta">
+        <p>Mamá: <strong>Angelicaa Arrecis</strong></p>
+        <p>Tel: <strong>+502 5769-6457</strong></p>
+        <div class="buttons">
+          <a class="btn call" href="tel:+50257696457">Llamar</a>
+          <a class="btn wa" href="https://wa.me/50257696457" target="_blank">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
